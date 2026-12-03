@@ -1,0 +1,6 @@
+{
+  "name": "Cabinet El BOURKA — Cabinet Dentaire à Bensouda, Fès",
+  "description": "Site officiel du Cabinet El BOURKA à Bensouda, Fès. Soins dentaires, écoute et accompagnement personnalisé avec El BOURKA MOHEMED.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
