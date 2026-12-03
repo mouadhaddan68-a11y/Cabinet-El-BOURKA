@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "Cabinet El BOURKA — Cabinet Dentaire à Bensouda, Fès",
+  "name": "cabinet-el-bourka — Cabinet Dentaire à Bensouda, Fès",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
